@@ -38,7 +38,6 @@ We will present an introduction to using tracks for analyses in the era of **lar
 > * [Isik Gokcen Karslioglu](#facilitators), Purdue University ([ikarslio@purdue.edu](mailto:ikarslio@purdue.edu))
 >  
 > #### All Facilitators
-
 > * [Richa Sharma](#facilitators), University of Puerto Rico, Mayaguez ([richa.sharma@cern.ch](mailto:richa.sharma@cern.ch))
 > * [Suman Das Gupta](#facilitators), Saha Institute of Nuclear Physics (SINP), India ([suman.das.gupta@cern.ch](mailto:suman.das.gupta@cern.ch))
 > * [Jeffrey Davis](#facilitators), Johns Hopkins University ([jeffrey.jeffrey.raymond@cern.ch](mailto:jeffrey.jeffrey.raymond@cern.ch))
