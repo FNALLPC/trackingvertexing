@@ -48,7 +48,7 @@ We will present an introduction to using tracks for analyses in the era of **lar
 
 
 > ## Mattermost Chat
-> **The [Tracking and Vertexing Short Exercise](https://mattermost.web.cern.ch/cmsdaslpc2027/channels/shortextrackingvertexing) channel will be available once you join the [CMSDAS@LPC2025](https://mattermost.web.cern.ch/cmsdaslpc2027/channels/town-square) team. Direction for how to join this Mattermost chat team can be found on the <a href="setup.html">setup</a> page.**
+> **The [Tracking and Vertexing Short Exercise](https://mattermost.web.cern.ch/cmsdaslpc2027/channels/shortextrackingvertexingteam) channel will be available once you join the [CMSDAS@LPC2027](https://mattermost.web.cern.ch/cmsdaslpc2027/channels/town-square) team. Direction for how to join this Mattermost chat team can be found on the <a href="setup.html">setup</a> page.**
 {: .discussion}
 
 > ## Introduction Slides
