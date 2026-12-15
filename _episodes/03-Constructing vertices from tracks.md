@@ -341,7 +341,7 @@ import ROOT
 
 def isGoodPV(vertex):
     if ( vertex.isFake()        or 
-         vertex.ndof < 4.0      or 
+         vertex.ndof() < 4.0      or 
          abs(vertex.z()) > 24.0 or 
          abs(vertex.position().Rho()) > 2):
            return False
