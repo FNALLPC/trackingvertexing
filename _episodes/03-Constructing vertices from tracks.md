@@ -275,8 +275,8 @@ events.toBegin()
 for event in events:
     event.getByLabel("offlinePrimaryVertices", primaryVertices)
     pv = primaryVertices.product()
-    for i in xrange(pv.size() - 1):
-        for j in xrange(i + 1, pv.size()):
+    for i in range(pv.size() - 1):
+        for j in range(i + 1, pv.size()):
             deltaz_histogram.Fill(pv[i].z() - pv[j].z())
 
 c = ROOT.TCanvas ("c", "c", 800, 800)
