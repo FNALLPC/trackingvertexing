@@ -399,7 +399,7 @@ Add the analogous 2D plots for x versus z and y vs z positions.
 > 
 > def isGoodPV(vertex):
 >     if ( vertex.isFake()        or \
->          vertex.ndof < 4.0      or \
+>          vertex.ndof() < 4.0      or \
 >          abs(vertex.z()) > 24.0 or \
 >          abs(vertex.position().Rho()) > 2):
 >            return False
