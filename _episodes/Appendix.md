@@ -56,7 +56,7 @@ The dataset used in this exercise has been collected by the CMS experiment, in p
 
 Copy `CMSDAS_TP` inside `CMSSW_14_0_19/src`:
 ~~~
-cp -r /eos/uscms/store/user/cmsdas/2025/short_exercises/trackingvertexing/CMSDAS_TP .
+cp -r /eos/uscms/store/user/cmsdas/2027/short_exercises/trackingvertexing/CMSDAS_TP .
 ~~~
 {: .language-bash}
 Exploring the content of the `TP_Z_DATA.root` and `TP_Z_MC.root` files, the `StandAloneEvents` tree has these variables in which we are interested in:
@@ -130,7 +130,7 @@ Half-view of CMS tracker (color indicates average number of hits):
 ~~~
 import ROOT
 import DataFormats.FWLite as fwlite
-events = fwlite.Events("/eos/uscms/store/user/cmsdas/2025/short_exercises/trackingvertexing/run321167_ZeroBias_AOD.root")
+events = fwlite.Events("/eos/uscms/store/user/cmsdas/2027/short_exercises/trackingvertexing/run321167_ZeroBias_AOD.root")
 
 clusterSummary = fwlite.Handle("ClusterSummary")
 
@@ -187,7 +187,7 @@ Consider the following script:
 import DataFormats.FWLite as fwlite
 import ROOT
 
-events = fwlite.Events("/eos/uscms/store/user/cmsdas/2025/short_exercises/trackingvertexing/run321167_ZeroBias_AOD.root")
+events = fwlite.Events("/eos/uscms/store/user/cmsdas/2027/short_exercises/trackingvertexing/run321167_ZeroBias_AOD.root")
 tracks = fwlite.Handle("std::vector<reco::Track>")
 beamspot = fwlite.Handle("reco::BeamSpot")
 
