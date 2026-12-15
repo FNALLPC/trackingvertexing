@@ -10,14 +10,14 @@ latitude: "41.842258"        # decimal latitude of workshop venue (use https://w
 longitude: "-88.245781"       # decimal longitude of the workshop venue (use https://www.latlong.net)
 humandate: "Synchronously January, 2023"    # human-readable dates for the workshop (e.g., "Feb 17-18, 2020")
 humantime: "24/7"    # human-readable times for the workshop (e.g., "9:00 am - 4:30 pm")
-startdate: 2026-01-12 # machine-readable start date for the workshop in YYYY-MM-DD format like 2015-01-01
-enddate: 2026-01-16   # machine-readable end date for the workshop in YYYY-MM-DD format like 2015-01-02
-email: ["emery.nibigira@cern.ch"]
+startdate: 2027-01-11 # machine-readable start date for the workshop in YYYY-MM-DD format like 2015-01-01
+enddate: 2027-01-15   # machine-readable end date for the workshop in YYYY-MM-DD format like 2015-01-02
+email: ["ikarslio@purdue.edu"]
 ---
 
 ![CMS Detector Slice](https://cmsexperiment.web.cern.ch/sites/cmsexperiment.web.cern.ch/files/detectoroverview.gif){:width="50%"}
 
-## Welcome to the CMS Data Analysis School 2026 Tracking and Vertexing Short Exercise!
+## Welcome to the CMS Data Analysis School 2027 Tracking and Vertexing Short Exercise!
 
 We will present an introduction to using tracks for analyses in the era of **large pile-up** (many primary vertices). Our exercises will all use real data and will familiarize you with the following techniques:
 
@@ -35,18 +35,20 @@ We will present an introduction to using tracks for analyses in the era of **lar
 
 > ## Facilitators
 > #### Lead Contact
-> * [Yanxi Gu](#facilitators), University of California, San Diego ([yag002@ucsd.edi](mailto:yag002@ucsd.edu))
+> * [Isik Gokcen Karslioglu](#facilitators), Purdue University ([ikarslio@purdue.edu](mailto:ikarslio@purdue.edu))
 >  
 > #### All Facilitators
 
-> * [Isik Gokcen Karslioglu](#facilitators), Purdue University, West Lafayette (ikarslio@purdue.edu)
-> * [Richa Sharma](#facilitators), University of Puerto Rico, Mayaguez ([richa.sharma@cern.ch](mailto:richa.sharma@cern.ch)) 
+> * [Richa Sharma](#facilitators), University of Puerto Rico, Mayaguez ([richa.sharma@cern.ch](mailto:richa.sharma@cern.ch))
+> * [Suman Das Gupta](#facilitators), Saha Institute of Nuclear Physics (SINP), India ([suman.das.gupta@cern.ch](mailto:suman.das.gupta@cern.ch))
+> * [Jeffrey Davis](#facilitators), Johns Hopkins University ([jeffrey.jeffrey.raymond@cern.ch](mailto:jeffrey.jeffrey.raymond@cern.ch))
+> * [Rithika Ganesan](#facilitators), University of Tennessee, Knoxwille ([rithika.ganesan@cern.ch](mailto:rithika.ganesan@cern.ch))
 
 {: .testimonial}
 
 
 > ## Mattermost Chat
-> **The [Tracking and Vertexing Short Exercise](https://mattermost.web.cern.ch/cmsdaslpc2025/channels/shortextrackingvertexing) channel will be available once you join the [CMSDAS@LPC2025](https://mattermost.web.cern.ch/cmsdaslpc2025/channels/town-square) team. Direction for how to join this Mattermost chat team can be found on the <a href="setup.html">setup</a> page.**
+> **The [Tracking and Vertexing Short Exercise](https://mattermost.web.cern.ch/cmsdaslpc2027/channels/shortextrackingvertexing) channel will be available once you join the [CMSDAS@LPC2025](https://mattermost.web.cern.ch/cmsdaslpc2027/channels/town-square) team. Direction for how to join this Mattermost chat team can be found on the <a href="setup.html">setup</a> page.**
 {: .discussion}
 
 > ## Introduction Slides
