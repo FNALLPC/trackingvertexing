@@ -75,7 +75,12 @@ Now that the bins are set, we have defined the initial parameters for our fit. I
 
 To get the efficiency plot, we used the `TEfficiency` class from ROOT. You’ll see that in order to create a `TEfficiency object`, one of the constructors requires two `TH1 objects`, i.e., two histograms. One with all the probes and one with the passing probes.
 
-The creation of these `TH1 objects` is taken care of by the `src/make_hist.cpp` code. Note that we load all these functions in the src area directly in header of the `Efficiency.C` code. Now that you understand what the` Efficiency.C` macro does, run your code with in a batch mode `(-b)` and with a quit-when-done switch `(-q)` `root -q -b Efficiency.C`.
+The creation of these `TH1 objects` is taken care of by the `src/make_hist.cpp` code. Note that we load all these functions in the src area directly in header of the `Efficiency.C` code. Now that you understand what the` Efficiency.C` macro does, create the directory for the fit results and run your code in batch mode `(-b)` with a quit-when-done switch `(-q)``root -q -b Efficiency.C`.:
+~~~
+mkdir -p Fit_Result
+root -q -b Efficiency.C
+~~~
+{: .language-bash}
 
 When the execution finishes, you should have 2 new files. One on your working directory `Histograms_Data.root` and another one `Efficiency_Run2018.root` located at `Efficiency_Result/eta`. The second contains the efficiency we calculated, while the first file is used to re-do any unusable fits. If you want, check out the PDF files under the `Fit_Result/` directory, which contain the fitting results as the following one:
 
